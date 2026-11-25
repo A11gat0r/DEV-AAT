@@ -1,12 +1,25 @@
 COUNTRIES = {
+    # BRICS members are assigned to the project's Emerging comparison group.
     "IND": {"name": "India", "group": "Emerging"},
     "BRA": {"name": "Brazil", "group": "Emerging"},
     "IDN": {"name": "Indonesia", "group": "Emerging"},
     "MEX": {"name": "Mexico", "group": "Emerging"},
+    "CHN": {"name": "China", "group": "Emerging"},
+    "ZAF": {"name": "South Africa", "group": "Emerging"},
+    "RUS": {"name": "Russian Federation", "group": "Emerging"},
+    "SAU": {"name": "Saudi Arabia", "group": "Emerging"},
+    "EGY": {"name": "Egypt, Arab Rep.", "group": "Emerging"},
+    "ETH": {"name": "Ethiopia", "group": "Emerging"},
+    "ARE": {"name": "United Arab Emirates", "group": "Emerging"},
+    "IRN": {"name": "Iran, Islamic Rep.", "group": "Emerging"},
+    # The seven G7 members are assigned to the project's Established group.
     "USA": {"name": "United States", "group": "Established"},
     "DEU": {"name": "Germany", "group": "Established"},
     "JPN": {"name": "Japan", "group": "Established"},
     "GBR": {"name": "United Kingdom", "group": "Established"},
+    "CAN": {"name": "Canada", "group": "Established"},
+    "FRA": {"name": "France", "group": "Established"},
+    "ITA": {"name": "Italy", "group": "Established"},
 }
 START_YEAR = 2000
 END_YEAR = 2024

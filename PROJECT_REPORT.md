@@ -3,14 +3,14 @@
 ### Project Report
 
 ## 1. Introduction
-This project explores economic performance and development patterns across eight selected countries from 2000 to 2024. Four countries are assigned to an emerging-economy group and four to an established-power group for the purpose of comparative analysis.
+This project explores economic performance and development patterns across 19 selected countries from 2000 to 2024. BRICS members are assigned to the project's emerging group and G7 members to its established group, with Indonesia and Mexico retained from the original selection.
 
 ## 2. Problem statement
 Total GDP alone cannot provide a complete comparison of economic progress. Population size, price changes and exchange rates influence nominal GDP. This project therefore examines real output, income per person, industrial structure, trade, employment, health, connectivity and infrastructure.
 
 ## 3. Countries and analytical grouping
-Emerging (project-defined): India, Brazil, Indonesia and Mexico.
-Established (project-defined): United States, Germany, Japan and United Kingdom.
+Emerging (project-defined): Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, Saudi Arabia, United Arab Emirates, Indonesia and Mexico.
+Established (project-defined): Canada, France, Germany, Italy, Japan, United Kingdom and United States.
 These group labels are project-defined and should not be presented as a universal or official classification.
 
 ## 4. Objectives
@@ -31,7 +31,7 @@ These group labels are project-defined and should not be presented as a universa
 
 The primary data source for this project is the **World Bank World Development Indicators (WDI) API V2**.
 
-The dataset contains annual economic and development indicators for eight selected countries covering the period 2000–2024.
+The dataset contains annual economic and development indicators for 19 selected countries covering the period 2000–2024.
 
 ### 5.2 Economic Indicators
 
@@ -57,7 +57,7 @@ Two additional variables are calculated during preprocessing:
 ### 5.4 Dataset Dimensions
 
 The final processed dataset contains:
-- 8 countries.
+- 19 countries.
 - 25 years of observations per country.
 - 200 country-year observations.
 - 20 columns, including country information, original indicators and derived variables.
@@ -68,7 +68,7 @@ The final processed dataset contains:
 
 The project follows a structured data collection, preprocessing and exploratory data analysis workflow.
 
-1. **Data Collection:** Retrieve annual economic indicators for the eight selected countries using the World Bank World Development Indicators API V2.
+1. **Data Collection:** Retrieve annual economic indicators for the 19 selected countries using the World Bank World Development Indicators API V2.
 
 2. **Data Integration:** Merge the downloaded indicator datasets using country codes and year as common keys.
 
@@ -152,12 +152,12 @@ The analysis has the following limitations:
 
 ## 9. Results and Observations
 
-The analysis was performed using the cleaned dataset containing 200 observations across eight countries for the period 2000–2024.
+The analysis was originally performed using the cleaned dataset containing 200 observations across eight countries for the period 2000–2024. After adding BRICS and G7 members, rerun the fetch and preprocessing steps before interpreting results; the figures below describe the earlier eight-country dataset.
 
 ### 9.1 Dataset Overview
 
 - The final dataset contains 200 rows and 20 columns.
-- All eight selected countries have 25 annual observations each.
+- The earlier dataset had eight selected countries with 25 annual observations each; coverage for the expanded selection depends on World Bank indicator availability.
 - The dataset covers the complete study period from 2000 to 2024.
 - The dataset contains original economic indicators and two derived features: trade openness and GDP per capita annual percentage change.
 
@@ -222,7 +222,7 @@ The dashboard enables further exploration of these patterns through country prof
 
 ## 10. Conclusion
 
-Econolytics demonstrates the application of data collection, preprocessing, exploratory data analysis and interactive visualization to the study of economic indicators across eight selected countries from 2000 to 2024.
+Econolytics demonstrates the application of data collection, preprocessing, exploratory data analysis and interactive visualization to the study of economic indicators across 19 selected countries from 2000 to 2024.
 
 The project uses World Bank World Development Indicators data to examine economic performance across two project-defined groups: emerging and established economies.
 

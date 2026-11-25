@@ -9,12 +9,12 @@ The project uses data from the **World Bank World Development Indicators (WDI)**
 
 ## Project Scope
 
-- **Emerging economies (project-defined):** India, Brazil, Indonesia and Mexico.
-- **Established economies (project-defined):** United States, Germany, Japan and United Kingdom.
+- **Emerging economies (project-defined):** BRICS members Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, Saudi Arabia and the United Arab Emirates, plus Indonesia and Mexico from the original project selection.
+- **Established economies (project-defined):** G7 members Canada, France, Germany, Italy, Japan, the United Kingdom and the United States.
 - **Time period:** 2000–2024.
 - **Data source:** World Bank World Development Indicators API V2.
 
-The two country groups are analytical choices made for this project. They are not official World Bank emerging-market classifications.
+The two country groups are analytical choices made for this project, aligned here with BRICS and G7 membership for comparison. They are not official World Bank emerging-market classifications. Ethiopia is included as a BRICS member; Indonesia and Mexico remain from the original project selection.
 
 ## Features
 
@@ -28,10 +28,10 @@ The project consists of three main stages:
 
 The dashboard contains five sections:
 
-1. **Overview**
-   - Key dataset statistics.
-   - Latest available indicator values by country.
-   - Economic trends across the two country groups.
+1. **BRICS vs G7**
+   - Key dataset statistics and latest available indicator values by country.
+   - Group trend comparison in actual values or indexed to 100 at each group's first available year.
+   - Group summaries and GDP-per-capita-PPP convergence (emerging group mean as a share of established group mean).
 
 2. **Country Profiles**
    - Select an individual country.
@@ -53,6 +53,21 @@ The dashboard contains five sections:
    - View the cleaned dataset.
    - Examine missing values and their percentages.
    - Download the filtered dataset as a CSV file.
+
+
+## Analysis possibilities
+
+The BRICS-versus-G7 framing supports several complementary questions:
+
+- **Growth and volatility:** compare annual GDP growth averages, dispersion, and contraction years by group.
+- **Income convergence:** track GDP per capita at PPP and the emerging-to-established group ratio over time.
+- **Development outcomes:** compare life expectancy, internet use, electricity access and unemployment.
+- **Structural transformation and openness:** examine manufacturing share and trade openness.
+- **Country heterogeneity:** identify which countries drive group averages and compare each country with its group median.
+- **Resilience around shocks:** compare changes before, during and after selected global downturns, while treating timing as descriptive rather than causal.
+- **Indicator relationships:** explore correlations, with caution because repeated country-year observations are not independent and correlation does not establish causality.
+
+Group averages are unweighted, so each selected country contributes equally. Coverage varies by indicator and year; comparisons should display available counts alongside averages when extended further.
 
 ## Economic Indicators
 

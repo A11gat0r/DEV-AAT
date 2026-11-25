@@ -7,9 +7,9 @@ gdp_growth_pct,0,0.0
 gdp_per_capita_usd,0,0.0
 gdp_per_capita_ppp,0,0.0
 population,0,0.0
-manufacturing_pct_gdp,3,1.5
-exports_pct_gdp,0,0.0
-imports_pct_gdp,0,0.0
+manufacturing_pct_gdp,11,2.32
+exports_pct_gdp,13,2.74
+imports_pct_gdp,13,2.74
 unemployment_pct,0,0.0
 life_expectancy,0,0.0
 internet_users_pct,0,0.0
@@ -17,6 +17,6 @@ electricity_access_pct,0,0.0
 urban_population_pct,0,0.0
 country,0,0.0
 group,0,0.0
-trade_openness_pct_gdp,0,0.0
-gdp_per_capita_yoy_pct,8,4.0
-real_gdp_yoy_pct_check,8,4.0
+trade_openness_pct_gdp,13,2.74
+gdp_per_capita_yoy_pct,19,4.0
+real_gdp_yoy_pct_check,19,4.0
